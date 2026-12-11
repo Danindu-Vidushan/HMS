@@ -1,0 +1,4 @@
+1,6,ICU room charge (2 nights),45000.00,2026-11-26,Insurance,UNPAID
+2,4,Cardiology consultation + ECG,8500.00,2026-11-23,Cash,PAID
+3,2,Dengue full blood count,3200.00,2026-11-26,Cash,UNPAID
+4,3,Channeling fee,2500.00,2026-11-25,e-Wallet,PAID

@@ -1,0 +1,2 @@
+1,anonymous,123456,Anonymous Doctor,General Medicine,+94 77 123 4567,anonymous@hms.lk
+2,admin,admin123,Dr. Anusha Perera,Hospital Administrator,+94 71 234 5678,anusha@hms.lk

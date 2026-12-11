@@ -1,41 +1,49 @@
 package com.hms;
 
+/**
+ * Patient class (model class)
+ * This class keeps the details of one patient.
+ * One line in patients.txt = one Patient object.
+ * The order of the values in the text file is:
+ * id, full_name, nic, gender, age, phone, email, address,
+ * city, blood_group, registered_date
+ */
 public class Patient {
-    int id;
-    String name;
-    int age;
-    String gender;
-    String address;
-    String phoneNumber;
 
-    public Patient(int id, String name, int age, String gender, String address, String phoneNumber) {
-        this.id = id;
-        this.name = name;
-        this.age = age;
-        this.gender = gender;
-        this.address = address;
-        this.phoneNumber = phoneNumber;
-    }
+    private int    id;             // patient number (comes automatically)
+    private String fullName;       // full name of the patient
+    private String nic;            // NIC number
+    private String gender;         // Male / Female / Other
+    private int    age;            // age of the patient
+    private String phone;          // phone number
+    private String email;          // email address
+    private String address;        // home address
+    private String city;           // city
+    private String bloodGroup;     // A+ A- B+ B- AB+ AB- O+ O-
+    private String registeredDate; // the date the patient first came (yyyy-MM-dd)
 
-     public Patient(String name, int age, String gender, String address, String phoneNumber) {
-        super();
-        this.name = name;
-        this.age = age;
-        this.gender = gender;
-        this.address = address;
-        this.phoneNumber = phoneNumber;
-    }
-
-    
-    @Override
-    public String toString() {
-        return "Patient [id=" + id + ", name=" + name + ", age=" + age + ", gender=" + gender + ", address=" + address
-                + ", phoneNumber=" + phoneNumber + "]";
-    }
- 
+    /** Empty constructor. JSP needs this one. */
     public Patient() {
-        super();
     }
+
+    /** This constructor fills all the values at one time. HmsDAO uses this when it reads the file. */
+    public Patient(int id, String fullName, String nic, String gender, int age,
+                   String phone, String email, String address, String city,
+                   String bloodGroup, String registeredDate) {
+        this.id = id;
+        this.fullName = fullName;
+        this.nic = nic;
+        this.gender = gender;
+        this.age = age;
+        this.phone = phone;
+        this.email = email;
+        this.address = address;
+        this.city = city;
+        this.bloodGroup = bloodGroup;
+        this.registeredDate = registeredDate;
+    }
+
+    /* ----- Getters and setters ----- */
 
     public int getId() {
         return id;
@@ -45,20 +53,20 @@ public class Patient {
         this.id = id;
     }
 
-    public String getName() {
-        return name;
+    public String getFullName() {
+        return fullName;
     }
 
-    public void setName(String name) {
-        this.name = name;
+    public void setFullName(String fullName) {
+        this.fullName = fullName;
     }
 
-    public int getAge() {
-        return age;
+    public String getNic() {
+        return nic;
     }
 
-    public void setAge(int age) {
-        this.age = age;
+    public void setNic(String nic) {
+        this.nic = nic;
     }
 
     public String getGender() {
@@ -69,6 +77,30 @@ public class Patient {
         this.gender = gender;
     }
 
+    public int getAge() {
+        return age;
+    }
+
+    public void setAge(int age) {
+        this.age = age;
+    }
+
+    public String getPhone() {
+        return phone;
+    }
+
+    public void setPhone(String phone) {
+        this.phone = phone;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
+    }
+
     public String getAddress() {
         return address;
     }
@@ -77,13 +109,34 @@ public class Patient {
         this.address = address;
     }
 
-    public String getPhoneNumber() {
-        return phoneNumber;
+    public String getCity() {
+        return city;
     }
 
-    public void setPhoneNumber(String phoneNumber) {
-        this.phoneNumber = phoneNumber;
+    public void setCity(String city) {
+        this.city = city;
     }
 
-    
+    public String getBloodGroup() {
+        return bloodGroup;
+    }
+
+    public void setBloodGroup(String bloodGroup) {
+        this.bloodGroup = bloodGroup;
+    }
+
+    public String getRegisteredDate() {
+        return registeredDate;
+    }
+
+    public void setRegisteredDate(String registeredDate) {
+        this.registeredDate = registeredDate;
+    }
+
+    @Override
+    public String toString() {
+        return "Patient{id=" + id + ", fullName='" + fullName + "', nic='" + nic
+                + "', gender='" + gender + "', age=" + age + ", phone='" + phone
+                + "', city='" + city + "', bloodGroup='" + bloodGroup + "'}";
+    }
 }

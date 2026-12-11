@@ -1,0 +1,6 @@
+1,Dineth Perera,200012345678,Male,25,+94 77 000 1111,dineth.p@gmail.com,45 Galle Road,Kandy,B+,2026-01-15
+2,Kamal Silva,198512345678,Male,41,+94 71 111 2222,kamal.s@yahoo.com,12 Temple Road,Galle,O+,2026-02-03
+3,Sashini Fernando,199823456789,Female,28,+94 76 222 3333,sashini.f@gmail.com,88 Lake View,Kurunegala,AB+,2026-03-21
+4,Dasun Jayasuriya,197509876543,Male,51,+94 70 333 4444,dasun.j@outlook.com,3 Kandy Road,Peradeniya,A-,2026-05-09
+5,Nimali Gunawardena,199034567812,Female,36,+94 77 444 5555,nimali.g@gmail.com,21 Flower Road,Colombo,B-,2026-08-17
+6,Ruwan Bandara,196845678901,Male,58,+94 78 555 6666,ruwan.b@gmail.com,7 Hill Street,Nuwara Eliya,O-,2026-10-02

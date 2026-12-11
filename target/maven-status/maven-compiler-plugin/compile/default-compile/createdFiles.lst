@@ -1,3 +1,7 @@
-com\hms\hmsController.class
-com\hms\hmsDAO.class
+com\hms\HmsDAO.class
+com\hms\Appointment.class
+com\hms\Bill.class
+com\hms\Doctor.class
+com\hms\Admission.class
+com\hms\HMSController.class
 com\hms\Patient.class
