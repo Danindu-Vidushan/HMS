@@ -22,13 +22,6 @@ mvn clean package          # creates target/HMS.war
 # copy target/HMS.war into Tomcat's webapps/ folder, start Tomcat, open the URL above
 ```
 
-## Login
-
-| Username | Password   | Doctor                  |
-|----------|------------|-------------------------|
-| anonymous | 123456     | Anonymous Doctor     |
-| admin    | admin123   | Dr. Anusha Perera |
-
 ## Doctor Registration
 
 New doctors can create their own account from the home page
